@@ -44,7 +44,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <Link href="/" className="hover:text-zinc-500">
                 Home
               </Link>
-              <Link href="#" className="hover:text-zinc-500">
+              <Link href="/shop" className="hover:text-zinc-500">
                 Shop
               </Link>
               <Link href="#" className="hover:text-zinc-500">

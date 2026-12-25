@@ -27,7 +27,7 @@ export default function Home() {
             Shop the drop
           </Link>
           <Link
-            href="#"
+            href="/shop"
             className="border border-zinc-950 px-7 py-3 text-sm font-bold uppercase tracking-widest hover:bg-zinc-950 hover:text-white"
           >
             Collections

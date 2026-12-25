@@ -63,7 +63,7 @@ export default function Home() {
       </h2>
     </div>
     <Link
-      href="#"
+      href="/shop"
       className="hidden text-sm font-bold uppercase tracking-widest underline underline-offset-4 hover:text-zinc-500 sm:block"
     >
       View all
